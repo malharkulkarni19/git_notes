@@ -1,0 +1,95 @@
+Git Notes
+
+1) Check git is present/version check
+-- git --version
+
+2) Check status of repo
+-- git status
+
+3) Git initialize new repo
+-- git init
+
+Note :- By default the repo is on master, but we have to push it into master, use  following command
+-- git init -b main
+
+4) Commit code
+First you have to add file in staging area
+-- git add <filename>
+
+If you want to add all files add following command(use capital A only)
+-- git add -A
+
+If you want to know log of your file, use following command
+-- git log
+
+Now, how to commit
+-- git commit -m "This is commit message"
+
+While commiting the edited file, the previous version will be skipped while commiting the current file,
+to overcome this and commit both version, use following version
+-- git commit -a -m "My second commit for testing file
+
+5) Want to know what changes you done in existing file, use(use this before stagging)
+-- git diff
+
+TO check after staging
+-- git diff --staged
+
+After this, you can commit the file.
+
+6) Remove file from git repo
+-- git rm <filename>
+
+If file is cached/commited
+-- git rm --cached <fiename>
+
+7) Copy/clone a repo
+-- git clone <repo_url>
+
+8) Connect local repo to remote repo
+-- git remote add origin <repo_url>
+
+9) Remove local file into remote repo
+-- git push -u origin main
+
+Forcefully push
+-- git push -u -f origin main
+
+10) Push new file in same repo
+-- add to repo --(git init)
+-- commit file --(git commit -m "Commit message")
+-- push to repo --(git push origin main)
+
+11) Give a tag 
+-- git tag -a v1.0 -m "1st Release"
+
+12) Show all tags
+-- git tag
+
+13) View all commit messages
+-- git log --preety=online
+
+13) Show specific tag of version
+-- git show v1.0
+
+14) Push specific version in tag
+-- git push origin v1.0
+
+15) Create new branch
+-- git switch -c <branch name>
+
+Switch between branches
+-- git switch <branch_name>
+
+know how many branches in repo
+-- git branch --all
+
+Go back to previous branch
+-- git branch -
+
+Push any branch to remote repo
+-- git push origin <branch_name>
+
+15) Delete branch 
+-- git push origin --delete branch1
+
